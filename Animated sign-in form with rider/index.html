@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign In</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="blob blob1"></div>
+<div class="blob blob2"></div>
+<div class="stars" id="stars"></div>
+<div class="moon"></div>
+<div class="buildings" id="buildings"></div>
+<div class="road"><div class="road-dashes"></div></div>
+
+<!-- RIDER -->
+<div class="rider-wrap" id="rider">
+  <div class="puff"></div>
+  <div class="puff"></div>
+  <div class="puff"></div>
+  <svg class="rider-svg" viewBox="0 0 180 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle class="wheel" cx="38" cy="82" r="22" stroke="#94a3b8" stroke-width="4"/>
+    <circle cx="38" cy="82" r="8" fill="#334155"/>
+    <line class="wheel" x1="38" y1="62" x2="38" y2="102" stroke="#64748b" stroke-width="2.5"/>
+    <line class="wheel" x1="18" y1="82" x2="58" y2="82" stroke="#64748b" stroke-width="2.5"/>
+    <line class="wheel" x1="24" y1="68" x2="52" y2="96" stroke="#64748b" stroke-width="2.5"/>
+    <line class="wheel" x1="52" y1="68" x2="24" y2="96" stroke="#64748b" stroke-width="2.5"/>
+    <circle cx="38" cy="82" r="4" fill="#94a3b8"/>
+    <circle class="wheel" cx="138" cy="82" r="22" stroke="#94a3b8" stroke-width="4"/>
+    <circle cx="138" cy="82" r="8" fill="#334155"/>
+    <line class="wheel" x1="138" y1="62" x2="138" y2="102" stroke="#64748b" stroke-width="2.5"/>
+    <line class="wheel" x1="118" y1="82" x2="158" y2="82" stroke="#64748b" stroke-width="2.5"/>
+    <line class="wheel" x1="124" y1="68" x2="152" y2="96" stroke="#64748b" stroke-width="2.5"/>
+    <line class="wheel" x1="152" y1="68" x2="124" y2="96" stroke="#64748b" stroke-width="2.5"/>
+    <circle cx="138" cy="82" r="4" fill="#94a3b8"/>
+    <line x1="38" y1="82" x2="88" y2="46" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+    <line x1="88" y1="46" x2="138" y2="82" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+    <line x1="88" y1="46" x2="88" y2="82" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+    <line x1="88" y1="82" x2="38" y2="82" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+    <line x1="138" y1="60" x2="138" y2="46" stroke="#64748b" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="130" y1="46" x2="150" y2="46" stroke="#64748b" stroke-width="3" stroke-linecap="round"/>
+    <line x1="88" y1="46" x2="82" y2="36" stroke="#64748b" stroke-width="3" stroke-linecap="round"/>
+    <line x1="76" y1="35" x2="90" y2="35" stroke="#94a3b8" stroke-width="3.5" stroke-linecap="round"/>
+    <rect x="42" y="28" width="40" height="30" rx="4" fill="#0ea5e9" opacity=".92"/>
+    <rect x="44" y="30" width="36" height="26" rx="3" fill="#0284c7"/>
+    <text x="62" y="49" font-size="14" text-anchor="middle" fill="white" font-family="sans-serif" font-weight="bold">📦</text>
+    <line x1="42" y1="43" x2="82" y2="43" stroke="#7dd3fc" stroke-width="1.5"/>
+    <line x1="88" y1="72" x2="102" y2="82" stroke="#1e40af" stroke-width="5" stroke-linecap="round"/>
+    <line x1="88" y1="72" x2="74" y2="80" stroke="#1e40af" stroke-width="5" stroke-linecap="round"/>
+    <line x1="88" y1="72" x2="100" y2="44" stroke="#2563eb" stroke-width="6" stroke-linecap="round"/>
+    <line x1="100" y1="55" x2="138" y2="50" stroke="#2563eb" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="104" cy="35" r="12" fill="#fde68a"/>
+    <path d="M92 33 Q92 21 104 21 Q116 21 116 33 Z" fill="#dc2626"/>
+    <rect x="91" y="32" width="26" height="4" rx="2" fill="#b91c1c"/>
+    <rect x="98" y="37" width="16" height="4" rx="2" fill="#1e3a5f" opacity=".8"/>
+  </svg>
+</div>
+
+<!-- CARD -->
+<div class="card">
+  <div class="logo">
+    <div class="logo-icon">🛵</div>
+    <div class="logo-text">Swift<span>Drop</span></div>
+  </div>
+  <h2>Welcome back</h2>
+  <p class="sub">Sign in to track your deliveries</p>
+  <form onsubmit="handleSignIn(event)">
+    <div class="field">
+      <label>Gmail</label>
+      <div class="input-wrap">
+        <span class="ico">✉️</span>
+        <input type="email" placeholder="you@gmail.com" required>
+      </div>
+    </div>
+    <div class="field">
+      <label>Password</label>
+      <div class="input-wrap">
+        <span class="ico">🔒</span>
+        <input type="password" placeholder="••••••••" required>
+      </div>
+    </div>
+    <div class="forgot"><a href="#">Forgot password?</a></div>
+    <button class="btn" type="submit" id="signInBtn">Sign In</button>
+  </form>
+  <div class="divider">or</div>
+  <div class="footer">No account? <a href="#">Create one</a></div>
+</div>
+
+<script src="script.js">
+</script>
+</body>
+</html>
